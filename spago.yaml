@@ -1,9 +1,17 @@
 package:
   name: purescript
   dependencies:
+    - arrays
     - console
     - effect
+    - either
+    - maybe
+    - ordered-collections
     - prelude
+    - spec
+    - spec-node
+    - transformers
+    - unordered-collections
   test:
     main: Test.Main
     dependencies: []
