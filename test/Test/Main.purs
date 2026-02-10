@@ -19,15 +19,15 @@ import Test.Spec.Runner.Node (runSpecAndExitProcess)
 
 main :: Effect Unit
 main = runSpecAndExitProcess [ consoleReporter ] do
-  it "type is completely inferred" $ run_typecheckTm true
+  it "type is completely extracted from term" $ run_typecheckTm true
     Nothing
     (lamTm "x" (Just boolTy) (varTm "x"))
 
-  it "redundant annotation on lambda" $ run_typecheckTm false
+  it "redundant domain annotation" $ run_typecheckTm false
     (Just (arrTy (Just boolTy) (Just boolTy)))
     (lamTm "x" (Just boolTy) (varTm "x"))
 
-  it "using annotation on lambda" $ run_typecheckTm true
+  it "extract domain from domain annotation" $ run_typecheckTm true
     (Just (arrTy Nothing (Just boolTy)))
     (lamTm "x" (Just boolTy) (varTm "x"))
 

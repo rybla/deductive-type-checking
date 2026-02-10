@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "spago.install": "spago install",
+    "spago.test": "spago test",
     "spago.run": "spago run"
   },
   "devDependencies": {

@@ -28,9 +28,30 @@
     }
   ],
   [
+    "extract domain from domain annotation",
+    {
+      "timestamp": "1770758197906.0",
+      "success": true
+    }
+  ],
+  [
     "redundant annotation on lambda",
     {
       "timestamp": "1770758062041.0",
+      "success": true
+    }
+  ],
+  [
+    "redundant domain annotation",
+    {
+      "timestamp": "1770758197906.0",
+      "success": true
+    }
+  ],
+  [
+    "type is completely extracted from term",
+    {
+      "timestamp": "1770758197906.0",
       "success": true
     }
   ],
