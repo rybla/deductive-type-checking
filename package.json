@@ -1,0 +1,17 @@
+{
+  "name": "deductive-type-checking",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "spago.install": "spago install",
+    "spago.run": "spago run"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "purescript": "^0.15.15",
+    "spago": "^1.0.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
